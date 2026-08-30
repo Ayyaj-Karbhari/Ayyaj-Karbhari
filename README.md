@@ -1,7 +1,33 @@
 ## Hi there 👋
 
 #  About Me:
-🔭 I’m currently working on<br>• Building StudentXchange.in (Student Marketplace + Collab + Freelancing platform)<br><br>👯 I can collaborate on<br>• Real-world web/app development projects<br>• Startup ideas, AI, or productivity tools<br><br>🤝 I’m looking for help with<br>• Backend development (APIs, databases, scaling)<br>• Turning projects into real products/users<br><br>🌱 I’m currently learning<br>• Full Stack Development (JavaScript → Backend)<br>• JS DSA <br><br>💬 Ask me about<br>• Beginner coding (Java Basics, HTML, CSS, JS, & BASIC BACKEND)<br>• Building student-focused project
+🔭 I’m currently working on
+• Building a Productivity Dashboard using HTML, CSS & JavaScript
+• Improving my frontend development and JavaScript skills
+
+🌱 I’m currently learning
+• JavaScript & React.Js
+• Frontend Development
+
+🛠️ Tech I work with
+• HTML
+• CSS
+• JavaScript
+• Git & GitHub
+
+👯 I’m open to collaborating on
+• Beginner-friendly web development projects
+• Student projects and practical frontend applications
+
+💬 Ask me about
+• HTML, CSS & JavaScript
+• DOM Manipulation
+• Building beginner-friendly web projects
+• My journey into full-stack development
+
+🎯 My Goal
+• Become a strong Full-Stack Developer by building real-world projects and continuously improving my problem-solving skills.
+
 
 
 ## 🌐 Socials:
