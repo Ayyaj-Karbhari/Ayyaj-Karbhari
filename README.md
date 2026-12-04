@@ -40,12 +40,16 @@ I'm a Computer Engineering student and aspiring Full-Stack Developer passionate 
 ### 🎯 My Goal
 To become a skilled Full-Stack Developer by building real-world applications, improving my programming skills, and continuously exploring new technologies.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayyajkarbhari/) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ayyajkarbhari@gmail.com) 
+## 🌐 Connect With Me
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
+<p align="left">
+  <a href="www.linkedin.com/in/ayyajkarbhari">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:ayyajkarbhari@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ### ✍️ Quote
 The best thing about computers is they do exactly what we tell them to do; the worst thing is… they do exactly what we tell them to do!!
