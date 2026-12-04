@@ -40,22 +40,3 @@ I'm a Computer Engineering student and aspiring Full-Stack Developer passionate 
 ### 🎯 My Goal
 To become a skilled Full-Stack Developer by building real-world applications, improving my programming skills, and continuously exploring new technologies.
 
-## 🌐 Connect With Me
-
-<p align="left">
-  <a href="www.linkedin.com/in/ayyajkarbhari">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:ayyajkarbhari@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
-### ✍️ Quote
-The best thing about computers is they do exactly what we tell them to do; the worst thing is… they do exactly what we tell them to do!!
-
-
----
-[![](https://visitcount.itsvg.in/api?id=Ayyaj-Karbhari&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
