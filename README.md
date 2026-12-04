@@ -1,34 +1,44 @@
 ## Hi there 👋
 
-#  About Me:
-🔭 I’m currently working on
-• Building a Productivity Dashboard using HTML, CSS & JavaScript
-• Improving my frontend development and JavaScript skills
+I'm a Computer Engineering student and aspiring Full-Stack Developer passionate about building practical web applications and solving real-world problems through technology.
 
-🌱 I’m currently learning
-• JavaScript & React.Js
-• Frontend Development
+### 🚀 What I'm Working On
+- Developing a **Blog Platform** project.
+- Building web applications using React.js.
+- Improving my frontend and backend development skills.
 
-🛠️ Tech I work with
-• HTML
-• CSS
-• JavaScript
-• Git & GitHub
+### 🌱 Currently Learning
+- React.js
+- JavaScript
+- Backend Development
+- Full-Stack Web Development
 
-👯 I’m open to collaborating on
-• Beginner-friendly web development projects
-• Student projects and practical frontend applications
+### 🛠️ Tech Stack
 
-💬 Ask me about
-• HTML, CSS & JavaScript
-• DOM Manipulation
-• Building beginner-friendly web projects
-• My journey into full-stack development
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Tailwind CSS
 
-🎯 My Goal
-• Become a strong Full-Stack Developer by building real-world projects and continuously improving my problem-solving skills.
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
 
+**Database**
+- MongoDB
 
+**Tools & Technologies**
+- Git & GitHub
+- VS Code
+- Vite
+- React Router
+- Axios
+
+### 🎯 My Goal
+To become a skilled Full-Stack Developer by building real-world applications, improving my programming skills, and continuously exploring new technologies.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayyajkarbhari/) 
